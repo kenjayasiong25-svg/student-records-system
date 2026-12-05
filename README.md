@@ -1,4 +1,3 @@
-
 # Student Records System
 
 A web-based application for managing student information and academic records.
